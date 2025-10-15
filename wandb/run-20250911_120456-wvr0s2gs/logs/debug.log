@@ -1,0 +1,29 @@
+2025-09-11 12:04:56,782 INFO    MainThread:6972 [wandb_init.py:setup_run_log_directory():703] Logging user logs to d:\MLOPs\weights&biases\time_series_forecasting\wandb\run-20250911_120456-wvr0s2gs\logs\debug.log
+2025-09-11 12:04:56,782 INFO    MainThread:6972 [wandb_init.py:setup_run_log_directory():704] Logging internal logs to d:\MLOPs\weights&biases\time_series_forecasting\wandb\run-20250911_120456-wvr0s2gs\logs\debug-internal.log
+2025-09-11 12:04:56,783 INFO    MainThread:6972 [wandb_init.py:monkeypatch_ipython():622] configuring jupyter hooks <wandb.sdk.wandb_init._WandbInit object at 0x00000264919AD4D0>
+2025-09-11 12:04:56,783 INFO    MainThread:6972 [wandb_init.py:init():830] calling init triggers
+2025-09-11 12:04:56,783 INFO    MainThread:6972 [wandb_init.py:init():835] wandb.init called with sweep_config: {}
+config: {'_wandb': {}}
+2025-09-11 12:04:56,783 INFO    MainThread:6972 [wandb_init.py:init():871] starting backend
+2025-09-11 12:04:56,783 INFO    MainThread:6972 [wandb_init.py:init():874] sending inform_init request
+2025-09-11 12:04:56,799 INFO    MainThread:6972 [wandb_init.py:init():882] backend started and connected
+2025-09-11 12:04:56,834 INFO    MainThread:6972 [wandb_run.py:_label_probe_notebook():1318] probe notebook
+2025-09-11 12:04:56,835 INFO    MainThread:6972 [wandb_run.py:_label_probe_notebook():1328] Unable to probe notebook: 'NoneType' object has no attribute 'get'
+2025-09-11 12:04:56,836 INFO    MainThread:6972 [wandb_init.py:init():953] updated telemetry
+2025-09-11 12:04:56,851 INFO    MainThread:6972 [wandb_init.py:init():977] communicating run to backend with 90.0 second timeout
+2025-09-11 12:04:58,153 INFO    MainThread:6972 [wandb_init.py:init():1029] starting run threads in backend
+2025-09-11 12:04:59,988 INFO    MainThread:6972 [wandb_run.py:_console_start():2494] atexit reg
+2025-09-11 12:04:59,989 INFO    MainThread:6972 [wandb_run.py:_redirect():2342] redirect: wrap_raw
+2025-09-11 12:04:59,989 INFO    MainThread:6972 [wandb_run.py:_redirect():2411] Wrapping output streams.
+2025-09-11 12:04:59,991 INFO    MainThread:6972 [wandb_run.py:_redirect():2434] Redirects installed.
+2025-09-11 12:04:59,993 INFO    MainThread:6972 [wandb_init.py:init():1075] run started, returning control to user process
+2025-09-11 12:05:21,859 INFO    MainThread:6972 [wandb_run.py:_finish():2260] finishing run tirumala9999-university-of-north-texas/sales-forecasting/wvr0s2gs
+2025-09-11 12:05:21,864 INFO    MainThread:6972 [jupyter.py:save_history():480] not saving jupyter history
+2025-09-11 12:05:21,865 INFO    MainThread:6972 [jupyter.py:save_ipynb():404] not saving jupyter notebook
+2025-09-11 12:05:21,865 INFO    MainThread:6972 [wandb_init.py:_jupyter_teardown():607] cleaning up jupyter logic
+2025-09-11 12:05:21,866 INFO    MainThread:6972 [wandb_run.py:_atexit_cleanup():2459] got exitcode: 0
+2025-09-11 12:05:21,868 INFO    MainThread:6972 [wandb_run.py:_restore():2441] restore
+2025-09-11 12:05:21,868 INFO    MainThread:6972 [wandb_run.py:_restore():2447] restore done
+2025-09-11 12:05:22,526 INFO    MainThread:6972 [wandb_run.py:_footer_history_summary_info():3895] rendering history
+2025-09-11 12:05:22,528 INFO    MainThread:6972 [wandb_run.py:_footer_history_summary_info():3927] rendering summary
+2025-09-11 12:05:22,536 INFO    MainThread:6972 [wandb_run.py:_footer_sync_info():3856] logging synced files

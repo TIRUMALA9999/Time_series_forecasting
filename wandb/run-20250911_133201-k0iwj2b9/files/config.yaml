@@ -1,0 +1,65 @@
+_wandb:
+    value:
+        cli_version: 0.21.1
+        e:
+            wsem2yv4ans17bysu8ki12ocd5fvdc27:
+                cpu_count: 4
+                cpu_count_logical: 8
+                cudaVersion: "12.2"
+                disk:
+                    /:
+                        total: "1000187359232"
+                        used: "86999543808"
+                email: yegineni2002@gmail.com
+                executable: c:\Users\Lenovo\AppData\Local\Programs\Python\Python311\python.exe
+                gpu: NVIDIA GeForce MX250
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Pascal
+                      cudaCores: 384
+                      memoryTotal: "2147483648"
+                      name: NVIDIA GeForce MX250
+                      uuid: GPU-b9e121ca-fc1a-ab74-efb4-4eb2ff5bc368
+                host: DESKTOP-27BHPB5
+                memory:
+                    total: "8343445504"
+                os: Windows-10-10.0.26100-SP0
+                program: <python with no main file>
+                python: CPython 3.11.5
+                root: d:\MLOPs\weights&biases\time_series_forecasting
+                startedAt: "2025-09-11T18:32:01.303959Z"
+                writerId: wsem2yv4ans17bysu8ki12ocd5fvdc27
+        m: []
+        python_version: 3.11.5
+        t:
+            "1":
+                - 1
+                - 5
+                - 53
+                - 105
+            "2":
+                - 1
+                - 5
+                - 53
+                - 105
+            "3":
+                - 1
+                - 2
+                - 16
+            "4": 3.11.5
+            "5": 0.21.1
+            "8":
+                - 1
+                - 3
+            "12": 0.21.1
+            "13": windows-amd64
+epochs:
+    value: 15
+hidden_layer_size:
+    value: 50
+learning_rate:
+    value: 0.0005
+seed:
+    value: 1
+sequence_length:
+    value: 30
